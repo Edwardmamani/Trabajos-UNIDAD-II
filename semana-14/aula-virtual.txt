@@ -1,0 +1,26 @@
+GUÍA DE PRÁCTICA N° 14 — Guion de narración y dashboard mejorado
+Fecha de entrega: 1 de diciembre del 2026 11:59 PM
+Enunciado de la tarea: 
+Actividad formativa, no calificada: insumo directo de la EVI3-U2 (presentación del dashboard, 30 %, jueves 17/12).
+
+Entrega: un producto por equipo, en esta tarea del aula virtual.
+
+Plazo: domingo 29 de noviembre, 23:59.
+
+Qué suben:
+1. Guion de narración de datos (Plantilla A):
+El mensaje principal en una sola oración: qué pasa y qué hacer.
+La audiencia: quién escucha y qué decide.
+Las cinco partes del relato con su evidencia: contexto (la organización, su situación y la pregunta de análisis), problema (lo que muestran los datos), hallazgos (dos o tres, cada uno con el gráfico o indicador que lo sostiene), recomendación (qué proponemos y qué esperamos lograr) y llamado a la acción (qué debe decidir la audiencia).
+2. Dashboard mejorado: código (.ipynb o .py) y captura, aplicando la revisión de honestidad de la Plantilla B:
+Barras desde cero, misma escala al comparar, período completo o recorte justificado, sin 3D ni torta con muchas categorías.
+Títulos que enuncian la conclusión («Los lunes llegan más incidencias»), no solo el tema.
+Color con intención: gris para el contexto y un color fuerte solo para lo que importa.
+Eliminar lo que no sostiene el mensaje y rotular los valores directamente.
+3. Plantilla C: la coevaluación recibida en clase (criterios 1, 2 y 3 de la rúbrica RU2, con lo mejor de cada presentación y una mejora concreta) y las tres mejoras que aplicarán al tablero o al guion.
+
+Antes de empezar:
+Lean la semana 14 del texto de estudio (apartados 14.1 y 14.2), sobre todo las Tablas 19 (estructura del relato) y 20 (distorsiones que hay que evitar).
+Lean los comentarios del docente sobre su primera versión (tarea G-13, S13-V).
+Tengan el mensaje principal escrito en una oración antes de tocar el tablero.
+Importante: el guion y el dashboard mejorado son la base de la presentación final del jueves 17/12 (EVI3-U2, diez minutos por equipo con coevaluación). Cuanto más pulido llegue este borrador, menos trabajo quedarán para diciembre.

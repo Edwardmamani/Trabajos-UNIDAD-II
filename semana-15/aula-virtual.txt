@@ -1,0 +1,29 @@
+ENTREGA · GUÍA DE PRÁCTICA N° 15 — Cuaderno de análisis de texto
+Fecha de entrega: 6 de diciembre del 2026 11:59 PM
+Enunciado de la tarea: 
+Actividad formativa, no calificada; puede ser la herramienta avanzada del dashboard de su proyecto (rúbrica RU2, criterio 5).
+
+Entrega: un cuaderno por equipo, en esta tarea del aula virtual.
+
+Plazo: domingo 6 de diciembre, 23:59.
+
+Qué suben:
+1. Cuaderno de análisis de texto (.ipynb) desarrollado con comentarios_app_municipal.csv (150 comentarios de la aplicación móvil de la Municipalidad), que ejecuta de principio a fin e incluye:
+Conteo de comentarios: total, positivos y negativos.
+Normalización del texto: minúsculas, signos y tildes.
+Tokenización (por ejemplo, RegexpTokenizer(r"\w+")) y eliminación de palabras vacías con la lista de NLTK en español (313 palabras).Las decisiones del equipo sobre la lista: qué palabras quitaron (como «no», que cambia el sentido en el análisis de opiniones) y qué agregaron, cada una con su porqué.
+Frecuencias de palabras y de bigramas, y comparación entre los comentarios positivos y los negativos.
+Gráfico de barras de las frecuencias más altas.
+Tres hallazgos escritos para mejorar el servicio, cada uno con su evidencia (palabras, bigramas o conteos) y la acción que propone a la Municipalidad.
+2. Plantillas A, B y C de la G-15, completadas:
+Plantilla A (pasos 1 y 2): decisiones de limpieza del texto — conteos, normalización, tokenizador usado, ajustes a la lista de palabras vacías con su justificación, y un comentario antes y después de la limpieza.
+Plantilla B (pasos 3 y 4): las palabras positivas y negativas más frecuentes con su frecuencia, los bigramas negativos más frecuentes, y las respuestas sobre palabras de opinión vs. palabras de contexto, la queja que reconstruyen los bigramas y el acierto del léxico con una limitación con datos reales.
+Plantilla C (paso 6): los tres hallazgos (qué pasa, evidencia, acción para la Municipalidad) y la decisión del equipo sobre si integrarán el procesamiento de texto en su dashboard (RU2, criterio 5) y cómo.
+3. El conjunto de datos usado, o referencia a la celda de preparación del cuaderno de ejemplos.
+Además de esta entrega, cada integrante resuelve el cuestionario de autoevaluación F05 de la semana 15 en el aula virtual antes del mismo plazo: tiene retroalimentación inmediata y no se califica.
+
+Antes de empezar:
+Lean la semana 15 del texto de estudio (apartados 15.1 y 15.2), sobre todo la Tabla 21 (la cadena básica de procesamiento: normalización → tokenización → palabras vacías → conteo).
+Tengan a mano comentarios_app_municipal.csv: súbanlo a Colab desde la carpeta de conjuntos de datos del aula virtual, o ejecuten la celda de preparación del cuaderno de ejemplos.
+Revisen el «Error frecuente» del texto: usar la lista de palabras vacías sin revisarla pierde la información que se busca — quitar «no» borra la queja «no funciona».
+Importante: Recuerden que el martes 08/12 es feriado y que el informe escrito del modelado predictivo (EVI2-U2, ficha FO2) se entrega el jueves 10/12.
